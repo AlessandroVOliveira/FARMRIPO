@@ -96,46 +96,52 @@
 
 ## Traceability
 
-*Populated during roadmap creation.*
-
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| AUTH-01 | — | Pending |
-| AUTH-02 | — | Pending |
-| AUTH-03 | — | Pending |
-| AUTH-04 | — | Pending |
-| AUTH-05 | — | Pending |
-| UP-01 | — | Pending |
-| UP-02 | — | Pending |
-| UP-03 | — | Pending |
-| UP-04 | — | Pending |
-| PROD-01 | — | Pending |
-| PROD-02 | — | Pending |
-| ESTQ-01 | — | Pending |
-| ESTQ-02 | — | Pending |
-| ESTQ-03 | — | Pending |
-| ESTQ-04 | — | Pending |
-| ESTQ-05 | — | Pending |
-| NFE-01 | — | Pending |
-| NFE-02 | — | Pending |
-| NFE-03 | — | Pending |
-| APAG-01 | — | Pending |
-| APAG-02 | — | Pending |
-| APAG-03 | — | Pending |
-| REQUI-01 | — | Pending |
-| REQUI-02 | — | Pending |
-| REQUI-03 | — | Pending |
-| REL-01 | — | Pending |
-| REL-02 | — | Pending |
-| REL-03 | — | Pending |
-| REL-04 | — | Pending |
-| CFG-01 | — | Pending |
+| AUTH-01 | Phase 1 | Pending |
+| AUTH-02 | Phase 1 | Pending |
+| AUTH-05 | Phase 1 | Pending |
+| PROD-01 | Phase 2 | Pending |
+| PROD-02 | Phase 2 | Pending |
+| UP-01 | Phase 2 | Pending |
+| ESTQ-01 | Phase 3 | Pending |
+| ESTQ-02 | Phase 3 | Pending |
+| ESTQ-03 | Phase 3 | Pending |
+| NFE-01 | Phase 3 | Pending |
+| NFE-02 | Phase 3 | Pending |
+| NFE-03 | Phase 3 | Pending |
+| APAG-01 | Phase 3 | Pending |
+| APAG-02 | Phase 3 | Pending |
+| APAG-03 | Phase 3 | Pending |
+| UP-02 | Phase 4 | Pending |
+| UP-03 | Phase 4 | Pending |
+| UP-04 | Phase 4 | Pending |
+| REQUI-01 | Phase 4 | Pending |
+| REQUI-02 | Phase 4 | Pending |
+| REQUI-03 | Phase 4 | Pending |
+| REL-01 | Phase 5 | Pending |
+| REL-02 | Phase 5 | Pending |
+| REL-03 | Phase 5 | Pending |
+| REL-04 | Phase 5 | Pending |
+| ESTQ-04 | Phase 6 | Pending |
+| ESTQ-05 | Phase 6 | Pending |
+| AUTH-03 | Phase 6 | Pending |
+| AUTH-04 | Phase 6 | Pending |
+| CFG-01 | Phase 6 | Pending |
 
 **Coverage:**
 - v1 requirements: 30 total
-- Mapped to phases: 0
-- Unmapped: 30 ⚠️ *(will be resolved by roadmapper)*
+- Mapped to phases: 30
+- Unmapped: 0 ✓
+
+**Phase distribution:**
+- Phase 1 (Infrastructure & Auth Foundation): AUTH-01, AUTH-02, AUTH-05 (3 requirements)
+- Phase 2 (Master Data): PROD-01, PROD-02, UP-01 (3 requirements)
+- Phase 3 (NF-e Import, Stock & Accounts Payable): ESTQ-01, ESTQ-02, ESTQ-03, NFE-01, NFE-02, NFE-03, APAG-01, APAG-02, APAG-03 (9 requirements)
+- Phase 4 (Operations): UP-02, UP-03, UP-04, REQUI-01, REQUI-02, REQUI-03 (6 requirements)
+- Phase 5 (Intelligence): REL-01, REL-02, REL-03, REL-04 (4 requirements)
+- Phase 6 (Administration & Settings): ESTQ-04, ESTQ-05, AUTH-03, AUTH-04, CFG-01 (5 requirements)
 
 ---
 *Requirements defined: 2026-05-19*
-*Last updated: 2026-05-19 after initial definition*
+*Last updated: 2026-05-19 after roadmap creation (traceability populated)*
